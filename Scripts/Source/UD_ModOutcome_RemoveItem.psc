@@ -36,7 +36,7 @@ Function Outcome(UD_Modifier_Combo akModifier, UD_CustomDevice_RenderScript akDe
         Int loc_max = GetParamInt(akModifier, akDevice, asDataStr, 1, loc_min,    "Output")
         
         If RandomFloat(0.0, 100.0) < 100.0 * akModifier.MultVerboseness
-            PrintNotification(akDevice, ;/changed/; "and consume some item from your bag.")
+            PrintNotification(akDevice, ;/changed/; "and consume some item from %poss% bag.")
         EndIf
 
         akDevice.GetWearer().RemoveItem(loc_item, RandomInt(loc_min, loc_max))

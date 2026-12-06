@@ -49,9 +49,9 @@ Function Outcome(UD_Modifier_Combo akModifier, UD_CustomDevice_RenderScript akDe
             PrintNotification(akDevice, ;/changed/; "and is now unlocked.")
         Else
             If loc_devices.Length > 1
-                PrintNotification(akDevice, ;/changed/; "and unlocked several devices on you.")
+                PrintNotification(akDevice, ;/changed/; "and unlocked several devices on %obj%.")
             Else
-                PrintNotification(akDevice, ;/changed/; "and unlocked device on you.")
+                PrintNotification(akDevice, ;/changed/; "and unlocked device on %obj%.")
             EndIf
         EndIf
     EndIf

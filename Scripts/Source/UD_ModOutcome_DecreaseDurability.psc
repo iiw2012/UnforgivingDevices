@@ -50,9 +50,9 @@ Function Outcome(UD_Modifier_Combo akModifier, UD_CustomDevice_RenderScript akDe
         If loc_method_list2 == "S" || loc_method_list2 == "SELF"
             PrintNotification(akDevice, ;/changed/; "and weakened itself a little bit.")
         ElseIf loc_method_list2 == "A" || loc_method_list2 == "ALL"
-            PrintNotification(akDevice, ;/changed/; "and weakened all your devices a little bit.")
+            PrintNotification(akDevice, ;/changed/; "and weakened all %poss% devices a little bit.")
         Else
-            PrintNotification(akDevice, ;/changed/; "and weakened some of your devices a little bit.")
+            PrintNotification(akDevice, ;/changed/; "and weakened some of %poss% devices a little bit.")
         EndIf
     EndIf
 
